@@ -3,6 +3,7 @@ import math
 import pandas as pd
 import matplotlib.pyplot as plt
 
+from business_logic import business_insights
 
 CSV_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "movies.csv")
 COLUMNS = ["Movie", "Genre", "Rating"]
@@ -205,7 +206,8 @@ def main():
         print("1. Summary")
         print("2. Genre-wise Average")
         print("3. Display Charts")
-        print("4. Exit")
+        print("4. Business Intelligence Report")
+        print("5. Exit")
 
         choice = input("Enter your choice: ").strip()
 
@@ -219,8 +221,11 @@ def main():
             display_charts(data)
 
         elif choice == "4":
-            print("Thank you for using Movie Rating Analyzer.")
-            break
+            business_insights(data)
+
+        elif choice == "5":
+           print("Thank you for using Movie Rating Analyzer.")
+           break
 
         else:
             print("Invalid choice. Please select 1, 2, 3 or 4.")

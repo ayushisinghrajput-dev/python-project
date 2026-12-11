@@ -185,3 +185,74 @@ information.
 
 ## Test case :- 4
 ![alt text](<Screenshot 2026-11-14 192034.png>)
+
+Business Intelligence Implementation
+
+1. Task Description
+
+As an additional task assigned by our instructor, I was asked to implement a Business Intelligence feature in the existing Movie Rating Analyzer project. The objective was to analyze movie rating data from a business perspective and generate meaningful insights about genre performance.
+
+2. Implementation
+
+To complete this task, I developed a "business_insights(data)" function in the "business_logic.py" module using Python and Pandas. The function processes the movie dataset and performs genre-wise data analysis, performance classification, popularity analysis, and business recommendation generation.
+
+3. Key Functionalities
+
+1. Genre-wise Data Analytics: Groups movies according to their genres and calculates the total number of movies and average rating for each genre.
+
+2. Business Performance Classification: Classifies genres into three categories based on their average ratings:
+
+- High Performance: Average rating greater than or equal to 8.
+- Moderate Performance: Average rating greater than or equal to 7 but below 8.
+- Low Performance: Average rating below 7.
+
+3. Genre Popularity Analysis: Calculates the number of movies in each genre and identifies the most featured genre.
+
+4. Business Recommendations: Identifies the best-performing and lowest-performing genres and generates recommendations for future content planning and performance monitoring.
+
+5. Performance Summary: Displays the number of genres belonging to High, Moderate, and Low Performance categories.
+
+6. Overall Business Summary: Calculates and displays the total number of movies, total genres, and overall average movie rating.
+
+4. Execution and Output Analysis
+
+The implemented feature was executed successfully using the available movie dataset containing 8 movie records across 3 genres.
+
+The analysis generated the following results:
+
+Genre| Total Movies| Average Rating| Performance
+Action| 1| 10.00| High Performance
+Romance| 2| 7.50| Moderate Performance
+SciFi| 5| 8.72| High Performance
+
+Overall Analysis Results:
+
+- Total Movies: 8
+- Total Genres: 3
+- Most Featured Genre: SciFi
+- Best Performing Genre: Action
+- Lowest Performing Genre: Romance
+- Overall Average Rating: 8.68
+
+Performance Classification Results:
+
+- High Performance Genres: 2
+- Moderate Performance Genres: 1
+- Low Performance Genres: 0
+
+5. Business Recommendations
+
+Based on the analysis, the program generated the following recommendations:
+
+- Consider Action for future content planning.
+- Monitor Romance genre performance.
+
+These recommendations are generated automatically using conditional statements based on genre average ratings.
+
+6. Integration with Main Application
+
+The Business Intelligence feature was integrated into the existing Movie Rating Analyzer through the interactive menu as Option 4 (Business Intelligence Report). When the user selects this option, the "business_insights(data)" function is called to generate and display the complete report. After the analysis is completed, the application returns to the main menu, allowing the user to continue or exit the program.
+
+7. Final Result
+
+The Business Intelligence feature was successfully implemented and executed. It extends the functionality of the Movie Rating Analyzer by providing genre-wise data analytics, performance classification, popularity analysis, business recommendations, and an overall business summary. This implementation demonstrates how Python and Pandas can be used to convert raw movie rating data into meaningful business insights for content planning and performance evaluation.
